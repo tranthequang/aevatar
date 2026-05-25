@@ -159,7 +159,7 @@ public sealed class ChannelCardConversationTurnRunner : IConversationCardTurnRun
                 token,
                 new LarkCardKitSettingsRequest(
                     CardId: cardId,
-                    SettingsJson: """{"streaming_mode": false}""",
+                    SettingsJson: """{"config":{"streaming_mode":false}}}""",
                     Sequence: sequence,
                     IdempotencyKey: $"orphan-close-{cardId}"),
                 ct);
